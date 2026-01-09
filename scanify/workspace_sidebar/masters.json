@@ -1,0 +1,101 @@
+{
+ "app": "scanify",
+ "creation": "2025-12-26 17:16:48.487113",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "for_user": "Administrator",
+ "header_icon": "calendar-range",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "home",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Home",
+   "link_to": "Scanify",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "wrench",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Prima Division",
+   "link_to": "Prima",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "pen-tool",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Vektra Division",
+   "link_to": "Vektra",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "bolt",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Masters",
+   "link_to": "Masters",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "monitor-check",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Reports",
+   "link_to": "Reports",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "chart",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Insights",
+   "link_to": "Insights",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "list-alt",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Users",
+   "link_to": "User",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-01-08 06:39:22.985372",
+ "modified_by": "Administrator",
+ "module": "Scanify",
+ "name": "Masters",
+ "owner": "Administrator",
+ "title": "Masters"
+}
